@@ -1,5 +1,7 @@
 # OnlineJudge 3 Roadmap 2021
 
+**deprecated warning**：roadmap 已废弃。OJ3 日后将不会进行功能更新，仅维护服务正常运行。
+
 ## 功能
 
 - [ ] 权限管理
@@ -28,4 +30,3 @@
 ## 运维
 
 - [ ] 完善上报和监控
-- [ ] Serverless
